@@ -33,6 +33,13 @@
     font-style: normal;
 }
 
+@font-face {
+    font-family: "FA-Brands";
+    src: url("../fonts/fa-brands-400.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+
 :root {
     --titlebar-gray: #333333;
 }
@@ -238,6 +245,15 @@ li {
     transform: scale(105%);
 }
 
+.secondary-link {
+    width: fit-content;
+    margin: 50px auto;
+}
+
+.secondary-link:hover {
+    transform: scale(105%);
+}
+
 .gallery {
     display: flex;
     gap: 40px;
@@ -307,6 +323,33 @@ li {
     text-align: center;
 }
 
+.windows::before {
+    font-family: "FA-Brands";
+    display: inline-block;
+    text-rendering: auto;
+    content: "\f17a";
+    font-size: 1.5em;
+    margin-right: 20px;
+}
+
+.linux::before {
+    font-family: "FA-Brands";
+    display: inline-block;
+    text-rendering: auto;
+    content: "\f17c";
+    font-size: 1.5em;
+    margin-right: 20px;
+}
+
+.macos::before {
+    font-family: "FA-Brands";
+    display: inline-block;
+    text-rendering: auto;
+    content: "\f179";
+    font-size: 1.5em;
+    margin-right: 20px;
+}
+
 @media (prefers-reduced-motion: no-preference) {
     body {
         animation: scrolling 2s linear infinite;
@@ -340,6 +383,10 @@ li {
     }
 
     .download-link {
+        transition: 0.1s ease-out;
+    }
+
+    .secondary-link {
         transition: 0.1s ease-out;
     }
 
